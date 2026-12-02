@@ -4,7 +4,7 @@ Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for 
 
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Scheduling)](https://www.nuget.org/packages/GroveGames.Scheduling)
 [![Build Status](https://github.com/grovegs/Scheduling/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/release.yml)
-[![Checks](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml)
+[![Tests](https://github.com/grovegs/Scheduling/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/tests.yml)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Scheduling)](https://github.com/grovegs/Scheduling/releases/latest)
 
 ---
