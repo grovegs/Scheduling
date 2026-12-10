@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "displayName": "GroveGames.Scheduling",
   "description": "Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for .NET and Unity",
-  "unity": "2021.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Scheduling",
   "changelogUrl": "https://github.com/grovegs/Scheduling/releases",
   "licensesUrl": "https://github.com/grovegs/Scheduling/blob/main/LICENSE",
