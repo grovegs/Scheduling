@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for .NET and Unity</Description>
-    <PackageTags>scheduling;scheduler;timer;delay;unity</PackageTags>
+    <Description>Zero-allocation timers and delayed callbacks in C# for Unity and .NET, with scaled, unscaled and realtime clocks.</Description>
+    <PackageTags>scheduler;timer;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
