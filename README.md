@@ -1,13 +1,11 @@
 # GroveGames.Scheduling
 
-Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for .NET and Unity.
+Zero-allocation timers and delayed callbacks in C# for Unity and .NET, with scaled, unscaled and realtime clocks.
 
-[![NuGet](https://img.shields.io/nuget/v/GroveGames.Scheduling)](https://www.nuget.org/packages/GroveGames.Scheduling)
 [![Build Status](https://github.com/grovegs/Scheduling/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml)
+[![NuGet](https://img.shields.io/nuget/v/GroveGames.Scheduling)](https://www.nuget.org/packages/GroveGames.Scheduling)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Scheduling)](https://github.com/grovegs/Scheduling/releases/latest)
-
----
 
 ## Features
 
@@ -18,33 +16,6 @@ Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for 
 - **Errors**: A callback that throws does not stop the others. `Update` runs every due call on all three clocks, then throws an `AggregateException` with what went wrong.
 - **Threads**: `Scheduler` is used from one thread, the one that calls `Update`. `ConcurrentScheduler` accepts `Schedule` from any thread and runs every callback on the thread that calls `Update`, which must always be the same one, so background work can hand results back to the main thread. A call scheduled on it is taken at the start of the next `Update`, and its delay counts from there. Both allocate nothing per call once warmed up. Cancel tokens on the updating thread.
 - **Dependency injection**: `AddScheduler()` or `AddConcurrentScheduler()` registers `IScheduler` with [GroveGames.DependencyInjection](https://github.com/grovegs/DependencyInjection) and updates it from Unity's time every frame.
-
-## Installation
-
-### .NET
-
-```bash
-dotnet add package GroveGames.Scheduling
-```
-
-### Unity
-
-Install the core through [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity) (`GroveGames.Scheduling`), then add the package to `Packages/manifest.json`:
-
-```json
-{
-    "dependencies": {
-        "com.grovegames.scheduling": "https://github.com/grovegs/Scheduling.git?path=src/GroveGames.Scheduling.Unity/Packages/com.grovegames.scheduling"
-    }
-}
-```
-
-The core uses C# 10, so add a `csc.rsp` to `Assets/`:
-
-```text
--langversion:10
--nullable:enable
-```
 
 ## Usage
 
@@ -91,19 +62,44 @@ builder.AddScheduler();
 
 Use `builder.AddConcurrentScheduler()` instead when code schedules from other threads.
 
+## .NET
+
+### Installation
+
+```bash
+dotnet add package GroveGames.Scheduling
+```
+
+## Unity
+
+### Installation
+
+Install the core through [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity) (`GroveGames.Scheduling`), then add the package to `Packages/manifest.json`:
+
+```json
+{
+    "dependencies": {
+        "com.grovegames.scheduling": "https://github.com/grovegs/Scheduling.git?path=src/GroveGames.Scheduling.Unity/Packages/com.grovegames.scheduling"
+    }
+}
+```
+
+The core uses C# 10, so add a `csc.rsp` to `Assets/`:
+
+```text
+-langversion:10
+-nullable:enable
+```
+
 ## Development
 
 ```bash
 dotnet test
 ```
 
----
-
 ## Contributing
 
 Contributions are welcome. Please read the [contribution guide](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md) first.
-
----
 
 ## License
 
