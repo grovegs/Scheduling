@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Scheduling.Tests;
+namespace GroveGames.Scheduling.Tests;
 
 public sealed class ScheduleTokenTests
 {
