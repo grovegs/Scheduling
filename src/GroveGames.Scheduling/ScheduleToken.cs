@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Scheduling;
+namespace GroveGames.Scheduling;
 
 public sealed class ScheduleToken
 {
