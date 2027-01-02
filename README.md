@@ -1,6 +1,6 @@
 # GroveGames.Scheduling
 
-Zero-allocation timers and delayed callbacks in C# for Unity and .NET, with scaled, unscaled and realtime clocks.
+Timers and delayed callbacks that create no garbage, in game time or real time. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/Scheduling/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Scheduling/actions/workflows/checks.yml)
