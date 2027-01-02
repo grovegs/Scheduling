@@ -2,7 +2,7 @@
   "name": "com.grovegames.scheduling",
   "version": "0.5.0",
   "displayName": "GroveGames.Scheduling",
-  "description": "Zero-allocation delayed callbacks with scaled, unscaled and realtime clocks for .NET and Unity",
+  "description": "Zero-allocation timers and delayed callbacks in C# for Unity and .NET, with scaled, unscaled and realtime clocks.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Scheduling",
   "changelogUrl": "https://github.com/grovegs/Scheduling/releases",
